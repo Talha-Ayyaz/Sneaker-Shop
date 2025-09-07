@@ -1,16 +1,5 @@
-# sneaker_shop
+# Sneaker Shop
 
-A new Flutter project.
+## Overview
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Sneaker Shop is a Flutter-based e-commerce application designed for browsing and purchasing sneakers with a clean and modern interface. The app showcases product listings, detailed descriptions, and an intuitive cart system to provide users with a smooth shopping experience. Built with scalability and responsiveness in mind, it demonstrates how Flutter can be used to create engaging and user-friendly online store applications.
